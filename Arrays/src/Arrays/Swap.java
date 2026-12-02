@@ -1,0 +1,19 @@
+package Arrays;
+
+public class Swap {
+ public static void main(String args[]) {
+	 int[] arr = {10, 20, 30, 40, 50};
+
+	 int temp = arr[0];
+
+	 arr[0] = arr[arr.length - 1];
+
+	 arr[arr.length - 1] = temp;
+
+	 for(int value : arr) {
+	     System.out.print(value + " ");
+	 }
+		 
+	 }
+ }
+
